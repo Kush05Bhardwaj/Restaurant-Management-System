@@ -21,7 +21,7 @@ It is designed as a polished frontend demo for restaurant operations: public mar
 - Public SaaS showcase: landing page, pricing, about, contact, maintenance, SEO metadata, manifest, and custom 404.
 - Demo auth: login, register, forgot password, reset password, validation, loading states, password reveal, and demo role picker.
 - Role system: Restaurant Owner, Manager, Waiter, Kitchen Staff, Cashier, Customer, and Super Admin.
-- Developer role switcher in the dashboard navbar.
+- Demo role switcher in the dashboard navbar.
 - Role-based dashboard homepages and sidebar navigation.
 - Customer QR menu with floating demo navigation and role switching.
 - Orders: filters, search, pagination, cards, details drawer, timeline, live tracking, and Kanban.
@@ -140,7 +140,7 @@ Any valid email and a password with at least 6 characters will work.
 | Cashier | Billing, payments, refunds, invoices |
 | Customer | QR menu experience |
 
-In development mode, the dashboard top navbar includes a role switcher for quick testing.
+The dashboard top navbar includes a role switcher for quick testing in local and deployed demo builds. Remove or hide it before shipping a real production tenant.
 
 ## Useful Routes
 

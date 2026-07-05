@@ -67,35 +67,33 @@ export function Header({ onMenuClick }: HeaderProps) {
         </div>
 
         <div className="flex items-center gap-2">
-          {process.env.NODE_ENV === "development" && (
-            <DropdownMenu>
-              <DropdownMenuTrigger asChild>
-                <Button variant="outline" className="hidden h-9 gap-2 md:inline-flex">
-                  <span className="text-muted-foreground">Current Role</span>
-                  <span>{roleLabels[activeRole]}</span>
-                  <ChevronDown className="h-4 w-4" />
-                </Button>
-              </DropdownMenuTrigger>
-              <DropdownMenuContent align="end" className="w-64">
-                <div className="px-2 py-2">
-                  <p className="text-xs text-muted-foreground">Current Role</p>
-                  <p className="font-medium">{roleLabels[activeRole]}</p>
-                </div>
-                <DropdownMenuSeparator />
-                {roleOptions.map((role) => (
-                  <DropdownMenuItem
-                    key={role}
-                    onClick={() => {
-                      setActiveRole(role)
-                      router.push(roleHome[role])
-                    }}
-                  >
-                    {roleLabels[role]}
-                  </DropdownMenuItem>
-                ))}
-              </DropdownMenuContent>
-            </DropdownMenu>
-          )}
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <Button variant="outline" className="hidden h-9 gap-2 md:inline-flex">
+                <span className="text-muted-foreground">Current Role</span>
+                <span>{roleLabels[activeRole]}</span>
+                <ChevronDown className="h-4 w-4" />
+              </Button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="end" className="w-64">
+              <div className="px-2 py-2">
+                <p className="text-xs text-muted-foreground">Current Role</p>
+                <p className="font-medium">{roleLabels[activeRole]}</p>
+              </div>
+              <DropdownMenuSeparator />
+              {roleOptions.map((role) => (
+                <DropdownMenuItem
+                  key={role}
+                  onClick={() => {
+                    setActiveRole(role)
+                    router.push(roleHome[role])
+                  }}
+                >
+                  {roleLabels[role]}
+                </DropdownMenuItem>
+              ))}
+            </DropdownMenuContent>
+          </DropdownMenu>
 
           <div className="hidden sm:flex items-center gap-1 rounded-lg bg-muted p-1">
             <Button
